@@ -1,0 +1,8 @@
+Name: Abdulrehman | Marks: 56.0 | Grade: C
+Name: Muzammil | Marks: 89.0 | Grade: A
+Name: Anaiza | Marks: 76.0 | Grade: B+
+Name: Alina | Marks: 67.0 | Grade: B
+Name: Ayat | Marks: 55.0 | Grade: C
+Name: iqra | Marks: 78.0 | Grade: B+
+Name: mahnoor | Marks: 67.0 | Grade: C
+Name: saira | Marks: 98.0 | Grade: A++
